@@ -1,0 +1,348 @@
+{
+  "profile": {
+    "rows": 240,
+    "issues": [],
+    "schema": {
+      "unique_key": "int",
+      "created_date": "datetime",
+      "closed_date": "datetime",
+      "agency": "str",
+      "complaint_type": "str",
+      "descriptor": "str",
+      "borough": "str",
+      "incident_zip": "str",
+      "latitude": "float",
+      "longitude": "float",
+      "status": "str",
+      "resolution_description": "str"
+    }
+  },
+  "rows": 240,
+  "source": "NYC Open Data API",
+  "measurements": [
+    {
+      "problem": "renamed_or_dropped_column",
+      "detector": "rules",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 80588,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "renamed_or_dropped_column",
+      "detector": "statistical",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 838917,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "renamed_or_dropped_column",
+      "detector": "llm_review",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 333160,
+      "cost_per_million_usd": 600.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "column_type_change",
+      "detector": "rules",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 74878,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "column_type_change",
+      "detector": "statistical",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 669066,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "column_type_change",
+      "detector": "llm_review",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 428348,
+      "cost_per_million_usd": 600.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "date_format_switch",
+      "detector": "rules",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 15205,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "date_format_switch",
+      "detector": "statistical",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 949397,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "date_format_switch",
+      "detector": "llm_review",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 404580,
+      "cost_per_million_usd": 600.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "lat_lon_swapped",
+      "detector": "rules",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 90600,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "lat_lon_swapped",
+      "detector": "statistical",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 954115,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "lat_lon_swapped",
+      "detector": "llm_review",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 436066,
+      "cost_per_million_usd": 600.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "exact_duplicate",
+      "detector": "rules",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 90473,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "exact_duplicate",
+      "detector": "statistical",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 1059567,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "exact_duplicate",
+      "detector": "llm_review",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 427601,
+      "cost_per_million_usd": 600.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "near_duplicate",
+      "detector": "rules",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 84180,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "near_duplicate",
+      "detector": "statistical",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 1046729,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "near_duplicate",
+      "detector": "llm_review",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 423707,
+      "cost_per_million_usd": 600.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "null_spike",
+      "detector": "rules",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 94273,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "null_spike",
+      "detector": "statistical",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 957927,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "null_spike",
+      "detector": "llm_review",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 445097,
+      "cost_per_million_usd": 600.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "closed_before_created",
+      "detector": "rules",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 94810,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "closed_before_created",
+      "detector": "statistical",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 1058238,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "closed_before_created",
+      "detector": "llm_review",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 403842,
+      "cost_per_million_usd": 600.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "zip_borough_mismatch",
+      "detector": "rules",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 94179,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "zip_borough_mismatch",
+      "detector": "statistical",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 1042345,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "zip_borough_mismatch",
+      "detector": "llm_review",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 433050,
+      "cost_per_million_usd": 600.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "complaint_descriptor_mismatch",
+      "detector": "rules",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 92806,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "complaint_descriptor_mismatch",
+      "detector": "statistical",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 1024184,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "complaint_descriptor_mismatch",
+      "detector": "llm_review",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 428253,
+      "cost_per_million_usd": 600.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "resolution_status_contradiction",
+      "detector": "rules",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 94664,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "resolution_status_contradiction",
+      "detector": "statistical",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 1054945,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "resolution_status_contradiction",
+      "detector": "llm_review",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 430204,
+      "cost_per_million_usd": 600.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "pii_in_free_text",
+      "detector": "rules",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 91344,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 1.0
+    },
+    {
+      "problem": "pii_in_free_text",
+      "detector": "statistical",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 1053403,
+      "cost_per_million_usd": 0.0,
+      "alerts_explainable": 0.0
+    },
+    {
+      "problem": "pii_in_free_text",
+      "detector": "llm_review",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "throughput_rows_sec": 431234,
+      "cost_per_million_usd": 600.0,
+      "alerts_explainable": 1.0
+    }
+  ]
+}
